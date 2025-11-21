@@ -56,7 +56,7 @@ def seed_database():
     conn.commit()
     cur.close()
     conn.close()
-    print("✅ Дані успішно додані до бази!")
+    print("Дані додані до бази")
 
 if __name__ == "__main__":
     seed_database()
